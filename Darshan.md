@@ -1,4 +1,4 @@
-* Know a bit of Git and GitHub
+* Knows a bit of Git and GitHub
 * You can always reach me if you wanna talk anything about Drones.
 
 ## 26th May 2020
