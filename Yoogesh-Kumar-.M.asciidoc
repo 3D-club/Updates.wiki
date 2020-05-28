@@ -1,0 +1,144 @@
+# Collecting GPS data
+## 28-05-2020
+[Reference](https://lastminuteengineers.com/neo6m-gps-arduino-tutorial/)
+
+**Connections**
+
+* Vcc to 3.3V
+[Don’t connect to 5V as it as neo6m might get fried to be on the safer side as per data sheet we can give 3-5V]
+* Rx-10
+* Tx-11
+* Gnd=Gnd
+***
+**Library Required**
+
+TinyGPSPlus
+SoftwareSerial
+Download and extract the zip file and save it inside the arudino library.
+
+_Example file path: D:\software\arduino-1.8.12\libraries_
+***
+
+ 
+**CODE**
+
+#include <TinyGPS++.h>
+
+#include <SoftwareSerial.h>
+
+// Choose two Arduino pins to use for software serial
+
+int RXPin = 11;
+
+int TXPin = 10;
+
+int GPSBaud = 9600;
+
+// Create a TinyGPS++ object
+
+TinyGPSPlus gps;
+
+// Create a software serial port called "gpsSerial"
+
+SoftwareSerial gpsSerial(RXPin, TXPin);
+
+void setup()
+
+{
+
+  // Start the Arduino hardware serial port at 9600 baud
+
+  Serial.begin(9600);
+
+  // Start the software serial port at the GPS's default baud
+
+  gpsSerial.begin(GPSBaud);
+
+}
+
+void loop()
+
+{
+
+  // This sketch displays information every time a new sentence is correctly encoded.
+
+  while (gpsSerial.available() > 0)
+
+    if (gps.encode(gpsSerial.read()))
+
+      displayInfo();
+
+  // If 5000 milliseconds pass and there are no characters coming in
+
+  // over the software serial port, show a "No GPS detected" error
+
+  if (millis() > 5000 && gps.charsProcessed() < 10)
+
+  {
+
+    Serial.println("No GPS detected");
+
+    while(true);
+
+  }
+
+}
+
+void displayInfo()
+
+{
+
+  if (gps.location.isValid())
+
+  {
+
+    Serial.print("Latitude: ");
+
+    Serial.println(gps.location.lat(), 6);
+
+    Serial.print("Longitude: ");
+
+    Serial.println(gps.location.lng(), 6);
+
+    Serial.print("Altitude: ");
+
+    Serial.println(gps.altitude.meters());
+
+  }
+
+  else
+
+  {
+
+    Serial.println("Location: Not Available");
+
+  }
+
+  Serial.println();
+
+  delay(1000);
+
+}
+
+
+***
+
+
+**OUTPUT**
+
+* Latitude: 9.926377
+* Longitude: 78.159988
+* Altitude: 0.000000
+***
+
+**NOTE**
+
+The led at the GPS module might take some time to blink as it takes time to connect with satellite.
+***
+
+**Draw Back**
+
+Not able to get proper Altitude reading, Latitude, Longitude values has some error.
+***
+
+
