@@ -3,3 +3,6 @@
 
 ## 26th May 2020
 * Took Technical PI of Anand Kumar.
+
+## 1st June
+* learned OpenCV commands for histograms
