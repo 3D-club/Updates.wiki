@@ -6,3 +6,8 @@
 
 ## 1st June
 * learned OpenCV commands for histograms
+
+
+## 2nd June
+* We are gonna start HR Rounds from tomorrow
+Today, I will be making LaTeX slides for Image enhancement and spatial domain filtering.
