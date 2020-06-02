@@ -11,4 +11,4 @@
 ## 2nd June
 * We are gonna start HR Rounds from tomorrow
 * Today, I will be making LaTeX slides for Image enhancement and spatial domain filtering.
-- 
+- Today, we are having PIs of Jhyothsna and Ayush Pathak
