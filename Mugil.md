@@ -5,5 +5,6 @@
 * website building 
 * played cards 
 # 6/6/2020
-* Industrial lecture about paper industry 
+* Industrial lecture about instrumentation at paper industry 
 * try to upgrade my kernel version, but it ended with error, ig it's because of not doing upgrade for my apt files. 
+* Industrial lecture about Instrumentation at BHELL
