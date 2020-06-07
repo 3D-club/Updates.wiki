@@ -19,3 +19,6 @@ Daily Updates
 * Gazebo(in progress)
 * V-Rep(thinking of learning)
 
+* ### Courses done
+* Unit testing in unity.
+* AI for robotics.
