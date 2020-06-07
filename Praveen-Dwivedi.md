@@ -16,4 +16,6 @@ Daily Updates
 * ### Other softwares/simulators:
 * ROS(basic)
 * Blender(basic)
-* Gazebo(
+* Gazebo(in progress)
+* V-Rep(thinking of learning)
+
