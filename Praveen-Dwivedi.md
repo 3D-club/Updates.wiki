@@ -20,5 +20,14 @@ Daily Updates
 * V-Rep(thinking of learning)
 
 * ### Courses done
-* Unit testing in unity.
+* Unit testing with unity framework to test embedded c programs.
 * AI for robotics.
+
+* ### Projects:
+
+* #### Ball blast game
+* Used JavaScript and HTML to develop simple web based game.
+* #### Line follower bot
+* Used Dijkstra & backtracking algorithm for path planning
+* ### AIR(autonomous drone)
+* work in progress
