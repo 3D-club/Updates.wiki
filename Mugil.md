@@ -10,3 +10,5 @@
 * Industrial lecture about Instrumentation at BHELL
 # 7/7/2020
 * error in kernel upgrade was improper dependencies. It needs libssl v1.1 above but I had v1.0 and I can't upgrade due Ubuntu 16.
+# 8/7/2020
+* Preparing ppt for PC
