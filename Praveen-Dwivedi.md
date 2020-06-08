@@ -18,6 +18,7 @@ Daily Updates
 * Blender(basic)
 * Gazebo(in progress)
 * V-Rep(thinking of learning)
+* RTOS
 
 * ### Courses done
 * Unit testing with unity framework to test embedded c programs.
@@ -29,5 +30,8 @@ Daily Updates
 * Used JavaScript and HTML to develop simple web based game.
 * #### Line follower bot
 * Used Dijkstra & backtracking algorithm for path planning
-* ### AIR(autonomous drone)
+* #### AIR(autonomous drone)
 * work in progress
+* #### Unit testing with unity framework. RTOS
+* Made microcontroller codes for I/O interface,Timer, Interrupts, I2C, etc.
+* Made testing scripts to check those codes.
