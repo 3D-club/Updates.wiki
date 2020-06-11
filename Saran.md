@@ -5,3 +5,8 @@
 
 # **27/5/2020**
 1. Applied for RISC-V individual membership
+
+# **11/6/2020**
+1. Recieved the individual membership of RISC V - free of cost
+2. Made a simple C++ header file (Library)
+3. Used the header file in a simple program
