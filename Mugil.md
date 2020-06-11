@@ -12,7 +12,7 @@
 * error in kernel upgrade was improper dependencies. It needs libssl v1.1 above but I had v1.0 and I can't upgrade due Ubuntu 16.
 # 8/6/2020
 * Preparing ppt for PC
-# 9/6/2020 to 10/6/2020
+# 9/6/2020 - 10/6/2020
 * little busy with my personal work
 # 11/6/2020
 * nothing much have small at kernel bus.
