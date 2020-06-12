@@ -35,6 +35,6 @@
 * Think of ways for funding.
 * Increase interaction with each other and more discussion on new ideas
 
-#how to use the strength
+## how to use the strength
 
-*Our team size after induction will be close to 40 which is more than many successful start-ups.
+*Our team size after induction will be close to 40 which is more than many successful start-ups*
