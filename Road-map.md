@@ -12,6 +12,7 @@
 
 ## Best digital medium to interact with them(give ratings and comments)
 * Discord
+`Has personal experience. Found it very useful for discussion on various topics`
 * Meet
 * Whatsapp
 
