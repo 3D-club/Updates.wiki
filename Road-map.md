@@ -8,9 +8,9 @@
 *## Regular update on the work in a common forum
 
 ## Sources to be provided 
-*
-*
-*
+*Ros content
+* Learning Simulated environment which can help for test flights
+* Learn dronekit library which is in python(thus can help us easily while embedding Python libraries like OpenCV)
 
 ## Best digital medium to interact with them(give ratings and comments)
 * Discord
@@ -24,8 +24,9 @@
 * 
 *
 ### 6
-* 
-*
+* Can split teams in a better way
+* Easy to manage.
+* Should not go with higher nber as we are
 
 ## Things need to be changed like the way our club works
 * Work and interact with aero people.
