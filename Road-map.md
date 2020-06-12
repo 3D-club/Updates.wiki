@@ -1,6 +1,6 @@
 # To-do list after induction
 
-## Different ways to make a 2 way learning where we'll teach juniors and learn from them also(include your own experiences)
+## Different ways to make a bidirectional learning where we'll teach juniors and learn from them also(include your own experiences)
 * ### Doing projects
 * ### KSS
 *
