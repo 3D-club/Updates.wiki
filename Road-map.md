@@ -25,3 +25,9 @@
 *
 *
 
+## Things need to be changed like the way our club works
+* Work with aero people.
+* Use of new technology and hardware
+* Do more research based project which can help in publishing some good papers.
+* Increase contacts and come up with ideas to make some product from our work.
+* Think of ways for funding.
