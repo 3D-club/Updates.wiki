@@ -1,3 +1,15 @@
+# Things I know 
+* Embaded c
+* python 
+* bash
+* Linux kernel programming 
+* ROS(basics)
+* v-rep 
+* HTML (basic)
+* git (basic)
+* Open CV
+* Assembly Language 
+* Neural Network (basic)
 # 2/6/2020
 * Joined this git repo
 # 3/6/2020 - 5/6/2020
