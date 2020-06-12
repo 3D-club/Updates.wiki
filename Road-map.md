@@ -1,8 +1,8 @@
 # To-do list after induction
 
 ## Different ways to make a 2 way learning where we'll teach juniors and learn from them also(include your own experiences)
-*
-*
+* ### Doing projects
+* ### KSS
 *
 
 ## Sources to be provided 
@@ -10,10 +10,10 @@
 *
 *
 
-## Best digital medium to interact with them
-*
-*
-*
+## Best digital medium to interact with them(give ratings and comments)
+* Discord
+* Meet
+* Whatsapp
 
 
 ## Should we take 8 or 6
