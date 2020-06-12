@@ -11,7 +11,6 @@
 * Assembly Language 
 * Neural Network (basic)
 * Dronekit
-## Development platforms
 # 2/6/2020
 * Joined this git repo
 # 3/6/2020 - 5/6/2020
