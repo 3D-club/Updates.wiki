@@ -1,5 +1,5 @@
 # Things I know 
-* Embaded c
+* Embedded c
 * python 
 * bash
 * Linux kernel programming 
