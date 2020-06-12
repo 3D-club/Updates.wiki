@@ -1,7 +1,7 @@
 # To-do list after induction
 
 ## Different ways to make a bidirectional learning where we'll teach juniors and learn from them also(include your own experiences)
-* ### Doing projects
+* ### Doing projects with juniors
 * ### KSS
 *
 
