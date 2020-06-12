@@ -3,7 +3,9 @@
 ## Different ways to make a bidirectional learning where we'll teach juniors and learn from them also(include your own experiences)
 * ### Doing projects with juniors
 * ### KSS
-*
+
+*## conducting regular meetings with juniors
+*## Regular update on the work in a common forum
 
 ## Sources to be provided 
 *
@@ -19,10 +21,10 @@
 
 ## Should we take 8 or 6
 ### 8
-*
+* 
 *
 ### 6
-*
+* 
 *
 
 ## Things need to be changed like the way our club works
@@ -32,3 +34,7 @@
 * Increase contacts and come up with ideas to make some product from our work.
 * Think of ways for funding.
 * Increase interaction with each other and more discussion on new ideas
+
+#how to use the strength
+
+*Our team size after induction will be close to 40 which is more than many successful start-ups.
