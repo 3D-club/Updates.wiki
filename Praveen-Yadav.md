@@ -1,6 +1,6 @@
-## 25 May 2020
-* prepared basic color tracking and color masking assignments for eYSIP.
-* took Anand Kumar's induction's PI
+### Member- 3D Tronix
+
+Things I have tried
 
 ## 3rd Jun 2020  (Imp Links)
 * Learning about feature detection and Matching.
@@ -12,3 +12,8 @@
 * Learning and preparing markdown notes on image segmentation.
 * Prepared examples like sudoku extraction with adaptive thresholding for better processing.
     
+## 25 May 2020
+* prepared basic color tracking and color masking assignments for eYSIP.
+* took Anand Kumar's induction's PI
+
+
