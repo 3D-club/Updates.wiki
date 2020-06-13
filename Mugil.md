@@ -12,7 +12,7 @@
 * Neural Network (basic)
 * Dronekit
 # 2/6/2020
-* Joined this git repo
+* Joined this repo
 # 3/6/2020 - 5/6/2020
 * studied a book 'Understanding of linux kernel'
 * website building 
