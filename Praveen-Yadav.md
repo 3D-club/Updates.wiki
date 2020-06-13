@@ -1,6 +1,6 @@
 ## Member - 3D Tronix
 ## Areas of Interest -
-    * **Aerial Vehicles ** (btw it's obvious)
+* **Aerial Vehicles** (btw it's obvious)
 
 Things I have tried
 
