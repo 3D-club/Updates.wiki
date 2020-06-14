@@ -8,7 +8,7 @@
 7. *Updating the github profile by all the club members before 16th June 2020* - our new method to document and track progress (https://github.com/3D-club/Updates/wiki)
 8. Ultimate project - sub systems?
 9. 3D preamble - harshini's content
-10.Team welfare meet
+10. Team welfare meet
 
 # Ideas for welcome meet
 
