@@ -20,7 +20,7 @@
 * martial arts (self-defense techniques)
 * fabrication methods
 ## Things I am learning currently
-*MATLAB in Coursera
-*ANSYS
+* MATLAB in Coursera
+* ANSYS in udamy  
 
 
