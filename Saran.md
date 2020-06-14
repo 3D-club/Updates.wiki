@@ -1,3 +1,14 @@
+# Some stuff I'm good at
+
+## Technical
+### programming language
+Python, C, C++
+### Profile experienced
+Path planning, communication, WiFi networks, computer architecture
+### Languages
+Tamil, English, Hindi- can understand, korean - can read (learnt in 4 days, simplest language I have seen)
+
+
 # **26/5/2020**
 1. folium - a python library to visualize GPS data in maps [link](https://python-visualization.github.io/folium/quickstart.html)
 
@@ -13,3 +24,7 @@
 
 # **13/6/2020**
 1.Learnt adobe Illustrator
+
+# **14/06/2020
+1. Started learning about GitHub for desktop 
+2. Learnt about branches
