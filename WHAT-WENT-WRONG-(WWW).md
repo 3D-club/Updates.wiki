@@ -1,0 +1,14 @@
+### This article is briefly about the mistakes that we have done during our work and also in our work. I(Sai Charan) narrating some of the issues.
+
+## MIT and VIT planes
+***
+
+We made these two planes identical and a new type of fuselage and structures. That design made the tail too weak and easy to break. 
+The plane became too heavy than expected. This resulted in insufficient propulsion of the motor(1000kv with 10x4.5prop).
+Apart from these two, there is a blunder mistake in fabrication: negligence in lateral stability. This might have caused due to lack of experience to the newly joined inductees.
+### Ultimate learnings:
+* **_Structural strength_**: As we are not so good at piloting, we are more into making planes so strong that it should not break at all. But, there we failed to consider that, this increased the weight of the plane so much. **Rather, we can concentrate to make lighter plane and make them more as a back-up.** _Along with that, we need good pilots this time!_
+* **_Fabrication_**: One should be very careful while they are fabricating a plane. Every fabricator must keep these following points in mind:
+   1. They should have very clear idea of what they are doing. Especially while marking the dimensions, one must be very careful and cautious of perpendicularly of the lines, type of cut required at certain sections, and the most important thing "the measurements".
+   2. Avoid using excess glues and unwanted strengthening. This gives you additional weight which is not at all good for a plane.
+   3. The most important one: "Symmetry". Make the plane, wings any other set-up like placing electronics symmetrically about the roll axis. this is very crucial to avoid lateral instability.
