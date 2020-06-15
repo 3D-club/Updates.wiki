@@ -1,5 +1,12 @@
-* Knows a bit of Git and GitHub
+# Areas where I can help you
+* Drone Hardware
+* Pixhawk flight controller
+* Raspberry PI
+* Sensors 
+* Know a bit of Git and GitHub
 * You can always reach me if you wanna talk anything about Drones.
+* OpenCV
+* Image Processing
 
 ## 26th May 2020
 * Took Technical PI of Anand Kumar.
@@ -21,4 +28,6 @@
 * Talked with **Jarvis**, a self-learning bot.
 * He is good but not as good as I thought.
 
-## 6th June 2020
+## 15th June 2020
+* learned Image Segmentation
+* Documenting Segmentation operations and Algorithms
