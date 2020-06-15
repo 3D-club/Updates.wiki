@@ -20,8 +20,8 @@ Stick to deadlines. Do not procrastinate. Time has a wonderful way of showing us
 Always keep your workspace neat and organized, whether it be Scient or 3D room. And abide by rules and regulations of Scient. 
 
 ## Document your works:
-** “ Science never solves a problem without creating ten more” - George Bernard Shaw.**
+ **“ Science never solves a problem without creating ten more” - George Bernard Shaw.**
 Always keep track of your work and progress by documenting them in Github.
 Welfare:
-** “ Time you enjoy wasting was not wasted” - John Lennon.**
+**“ Time you enjoy wasting was not wasted” - John Lennon.**
 _We will have fun activities at regular intervals_
