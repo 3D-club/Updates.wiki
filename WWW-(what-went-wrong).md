@@ -16,7 +16,13 @@ Apart from these two, there is a blunder mistake in fabrication: negligence in l
 ### Positives in the Design:
 1. The payload carrying mechanism is one of our best for payload loading and unloading systems.
 
-
+## TATVA - NIT CALICUTT
+*** 
+The plane which we made is completely out of shape. The main error in the design is
+* underestimation of the weights
+* lack of proper analysis
+* not test flights were done due to lack of time
+* the structure of the wing is not proper.
 
 
 
