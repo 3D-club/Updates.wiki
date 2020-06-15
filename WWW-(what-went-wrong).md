@@ -16,3 +16,7 @@ Apart from these two, there is a blunder mistake in fabrication: negligence in l
 ### Positives in the Design:
 1. The payload carrying mechanism is one of our best for payload loading and unloading systems.
 
+
+
+
+
