@@ -1,12 +1,20 @@
 **"Life and time are the world’s best teachers. Life teaches us to make good use of time and time teaches us the value of life" - Dr.A.P.J.Abdul Kalam**
 
-    **STARTED READING A WONDERFUL BOOK NAMED - SPACE INVADERS** HOW ROBOTIC SPACECRAFT EXPLORE THE SOLAR SYSTEM BY **_MICHAEL VAN PELT_******
+   
      
 
-                      _ALWAYS WOULD LOVE TO DISCUSS THINGS ABOUT AEROSPACE_
+                             ##   _ALWAYS WOULD LOVE TO DISCUSS THINGS ABOUT AEROSPACE_
+
+
+
+
                              
-                             
-                                       March - April
+               **STARTED READING A WONDERFUL BOOK NAMED - SPACE INVADERS** HOW ROBOTIC SPACECRAFT EXPLORE THE SOLAR SYSTEM BY **_MICHAEL VAN PELT_******
+                   
+                                      
+
+
+                                          ### March - April
 Did course on NPTEL Airplane performance
 
 Exploring courses like Hypersonics – from Shock Waves to Scramjets in edX.
