@@ -21,6 +21,6 @@
 * fabrication methods
 ## Things I am learning currently
 * MATLAB in Coursera
-* ANSYS in udamy  
+* ANSYS in udemy  
 
 
