@@ -1,7 +1,6 @@
 ### This article is briefly about the mistakes that we have done during our work and also in our work. I(Sai Charan) narrating some of the issues.
-
+*** 
 ## MIT and VIT planes
-***
 
 We made these two planes identical and a new type of fuselage and structures. That design made the tail too weak and easy to break. 
 The plane became too heavy than expected. This resulted in insufficient propulsion of the motor(1000kv with 10x4.5prop).
@@ -15,14 +14,30 @@ Apart from these two, there is a blunder mistake in fabrication: negligence in l
 
 ### Positives in the Design:
 1. The payload carrying mechanism is one of our best for payload loading and unloading systems.
+***
+## TATVA - NIT CALICUTT 
 
-## TATVA - NIT CALICUTT
-*** 
 The plane which we made is completely out of shape. The main error in the design is
 * underestimation of the weights
 * lack of proper analysis
 * not test flights were done due to lack of time
-* the structure of the wing is not proper.
+* the structure of the wing is not proper
+ **Positives in the model**
+* We have made it completely out of coroplast
+* after this model we learned about CG and other stability systems of a plane much deeper. 
+***
+## Boeing - IIT MADRAS
+
+This is one of the best planes of ours. We have made this by learning from our mistakes. We have made by learning out of our mistakes.
+* we made 3 planes completely out of coroplast and iterated for the development.
+* It flew very well comparatively any of our planes
+problems:
+  1. low propulsion
+  2. more drag issue
+  3. less payload fraction
+*** 
+THESE MISTAKES SHOULD BE KNOWN BY EVERYONE. APART FROM THAT, EVERYONE SHOULD KNOW THE RULES AND REGULATIONS FROM PREAMBLE.
+ 
 
 
 
