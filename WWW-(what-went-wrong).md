@@ -1,6 +1,6 @@
 ### This article is briefly about the mistakes that we have done during our work and also in our work. I(Sai Charan) narrating some of the issues.
 *** 
-## MIT and VIT planes
+## MIT(sky rush 2019) and VIT planes
 
 We made these two planes identical and a new type of fuselage and structures. That design made the tail too weak and easy to break. 
 The plane became too heavy than expected. This resulted in insufficient propulsion of the motor(1000kv with 10x4.5prop).
