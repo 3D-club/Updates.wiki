@@ -16,4 +16,4 @@
 ### [Problem statement](https://github.com/3D-club/Updates/blob/sai_charan/Boeing%20Aeromodelling.pdf)
 ### [Design report](https://github.com/3D-club/Updates/blob/sai_charan/Airaavat_SHA002729.pdf)
 ***
-Click here to go to WWW(what went wrong) page.
+# [Click here](https://github.com/3D-club/Updates/wiki/WWW-(what-went-wrong)) to go to WWW(what went wrong) page.
