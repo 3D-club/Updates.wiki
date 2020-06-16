@@ -25,3 +25,10 @@ In the start we tried to make a Vtol by pumping air over a stationary wing and g
 
 [Motor synchronize ](https://youtu.be/_DEHWejMGRM)
 
+**competitions participated**
+
+1. Sae 2019
+2. Tatva Nit calicut tech fest
+3. TransviNitt V2
+[Electrical circuit](https://drive.google.com/file/d/1KmPNJZw3FO5mpt_mtVyL8dt9IBm-l0KX/view?usp=drivesdk)
+
