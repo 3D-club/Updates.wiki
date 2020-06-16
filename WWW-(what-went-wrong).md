@@ -1,6 +1,6 @@
 ### This article is briefly about the mistakes that we have done during our work and also in our work. I(Sai Charan) narrating some of the issues.
 *** 
-## MIT(sky rush 2019) and VIT planes
+## [MIT(SkyRush-2019)](https://github.com/3D-club/Updates/wiki/_Competitions-2019-2020#mit---skyrush-2019) and [VIT (Aerodominator-2019)](https://github.com/3D-club/Updates/wiki/_Competitions-2019-2020#vit---aerodominator-2019) planes
 
 We made these two planes identical and a new type of fuselage and structures. That design made the tail too weak and easy to break. 
 The plane became too heavy than expected. This resulted in insufficient propulsion of the motor(1000kv with 10x4.5prop).
@@ -15,7 +15,7 @@ Apart from these two, there is a blunder mistake in fabrication: negligence in l
 ### Positives in the Design:
 1. The payload carrying mechanism is one of our best for payload loading and unloading systems.
 ***
-## TATVA - NIT CALICUTT 
+## [TATVA - NIT CALICUTT](https://github.com/3D-club/Updates/wiki/_Competitions-2019-2020#tatva---nit-calicutt-2019) 
 
 The plane which we made is completely out of shape. The main error in the design is
 * underestimation of the weights
@@ -26,7 +26,7 @@ The plane which we made is completely out of shape. The main error in the design
 * We have made it completely out of coroplast
 * after this model we learned about CG and other stability systems of a plane much deeper. 
 ***
-## Boeing - IIT MADRAS
+## [Boeing - IIT MADRAS](https://github.com/3D-club/Updates/wiki/_Competitions-2019-2020#iit-madras---boeing-2020)
 
 This is one of the best planes of ours. We have made this by learning from our mistakes. We have made by learning out of our mistakes.
 * we made 3 planes completely out of coroplast and iterated for the development.
@@ -38,5 +38,5 @@ problems:
 *** 
 THESE MISTAKES SHOULD BE KNOWN BY EVERYONE. APART FROM THAT, EVERYONE SHOULD KNOW THE RULES AND REGULATIONS FROM PREAMBLE.
  
- ## [CLICK HERE](https://github.com/3D-club/Updates/wiki/3D-PREAMBLE) TO GO TO "THE PREAMBLE" PAGE **
+ ## [CLICK HERE](https://github.com/3D-club/Updates/wiki/3D-PREAMBLE) TO GO TO "THE PREAMBLE" PAGE 
 
