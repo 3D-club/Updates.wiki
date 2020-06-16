@@ -1,4 +1,4 @@
-###   My Fascination
+##  My Fascination
 * Model-based Design of Dynamical System
 * Analysis and Mathematical modelling of Real-life Engineering Problem
 ##  Experience  
@@ -28,7 +28,6 @@
 * Aircraft Stability and Control
 * Control Bootcamp
 * Computer Vision Basics(Coursera)
-
 
 
 [LinkedIn Profile](https://www.linkedin.com/in/somnath-swain-61ba3b151)
