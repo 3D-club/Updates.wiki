@@ -7,3 +7,15 @@
 * CNC Coding 
 * Additive manufacturing 
 
+**previous projects**
+
+1. Morphing wing ornithopter 
+
+[Sangam Report](https://drive.google.com/file/d/1JqV4HK2SQ4z8vOGPkfbzuT4rH2NspMpN/view?usp=drivesdk)
+
+Then we replaced a motor gear system to servo mechanism and for actuation of servo with transmitter mughil written the code 
+
+2. Stationary glider 
+
+In the start we tried to make a Vtol by pumping air over a stationary wing and get the lift from that. But as the flow is turbulent the efficiency is very less. Then we changed our project to a Vtol with less transition parts in it to make it more stable. Here are some documents and YouTube links we followed.
+
