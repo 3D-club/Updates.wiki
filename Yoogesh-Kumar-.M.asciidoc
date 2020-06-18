@@ -14,7 +14,7 @@
 
 TinyGPSPlus
 SoftwareSerial
-Download and extract the zip file and save it inside the arudino library.
+Download and extract the zip file and save it inside the Arduino library.
 
 _Example file path: D:\software\arduino-1.8.12\libraries_
 ***
@@ -147,4 +147,9 @@ Not able to get proper Altitude reading, Latitude, Longitude values has some err
 * Took HR interview for the new inductees.
 * Building a quadcopter.
 * Studying DC-DC converters
- 
+
+# 7/6/2020 - 19/6/2020
+
+* Took HR interview for the new inductees.
+* Studying Synchronous Rectification.
+* Researching about DC fast charging topologies.
