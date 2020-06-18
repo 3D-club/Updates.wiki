@@ -28,3 +28,6 @@ Tamil, English, Hindi- can understand, korean - can read (learnt in 4 days, simp
 # **14/06/2020**
 1. Started learning about GitHub for desktop 
 2. Learnt about branches
+
+# **18/06/2020**
+1. Learnt about vector processors
