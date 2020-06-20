@@ -16,6 +16,6 @@
 * the quiz will be open for all the team members. The highest score of all the team members will be considered as the final score of the team.
 
 # SUAS Competition - Autonomous UAV Challenge
-[You can refer this link to know more about the competition](https://www.auvsi-suas.org/competitions)
-In this competition, both Aero and Tronics can participate
-The competition was canceled due to Covid-19 and  next time it is going to happen in 2021
+[You can refer this link to know more about the competition](https://www.auvsi-suas.org/competitions).
+In this competition, both Aero and Tronics can participate.
+The competition was canceled due to Covid-19 and  next time it is going to happen in 2021.
