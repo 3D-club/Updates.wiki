@@ -5,8 +5,8 @@
 
 # Flipkart GRiD 2.0 - Robotics Challenge
 * Registration for "Flipkart GRiD 2.0 - Robotics Challenge" ending Soon. Please visit [here](https://dare2compete.com/o/flipkart-grid-20-robotics-challenge-flipkart-grid-20-flipkart-113687) and register your team.
-### Registration deadline: 28June, 5pm
-## Level 1 (Qualifier): E-Commerce & Robotics Quiz
+* ### Registration deadline: 28June, 5pm
+* ## Level 1 (Qualifier): E-Commerce & Robotics Quiz
 * Quiz Window: 28 Jun'20, 9:00 PM IST to 28 Jun'20, 9:35 PM IST
 * Quiz duration: 00:25:00
 * Total number of questions: 35
