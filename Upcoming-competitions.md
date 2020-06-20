@@ -12,3 +12,4 @@
 * Total number of questions: 35
 * All questions will appear at once.
 * You'll be able to modify your answers before submitting the quiz.
+*  the questions in the quiz will be based on E-Commerce Trivia ([Reference](https://stories.flipkart.com)) and Robotics (Awareness + Robotics Fundamentals)
