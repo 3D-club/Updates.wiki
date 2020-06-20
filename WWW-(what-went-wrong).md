@@ -36,7 +36,9 @@ problems:
   2. more drag issue
   3. less payload fraction
 *** 
+We also need to find what is wrong in our implementation of ailerons and come with proper functioning ailerons.
+***
+
 THESE MISTAKES SHOULD BE KNOWN BY EVERYONE. APART FROM THAT, EVERYONE SHOULD KNOW THE RULES AND REGULATIONS FROM PREAMBLE.
  
  ## [CLICK HERE](https://github.com/3D-club/Updates/wiki/3D-PREAMBLE) TO GO TO "THE PREAMBLE" PAGE 
-
