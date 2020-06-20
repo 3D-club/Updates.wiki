@@ -13,3 +13,4 @@
 * All questions will appear at once.
 * You'll be able to modify your answers before submitting the quiz.
 *  the questions in the quiz will be based on E-Commerce Trivia ([Reference](https://stories.flipkart.com)) and Robotics (Awareness + Robotics Fundamentals)
+* the quiz will be open for all the team members. The highest score of all the team members will be considered as the final score of the team.
