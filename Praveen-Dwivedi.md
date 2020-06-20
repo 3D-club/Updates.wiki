@@ -35,3 +35,4 @@ Daily Updates
 * #### Unit testing with unity framework. RTOS
 * Made microcontroller codes for I/O interface,Timer, Interrupts, I2C, etc.
 * Made testing scripts to check those codes.
+* Learned about hwi,swi,clock, task, mems,etc.
