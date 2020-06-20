@@ -1,0 +1,3 @@
+#  3rd edition of the "FPV Drone Racing VIO Competition"
+* You can win up to 3,000$ by running your VIO algorithm on datasets (including stereo images, IMU, and event data) recorded with an FPV drone racing quadrotor flown by an expert pilot with speeds up to and over 20m/s. The submission deadline is September 27. The winner will be invited to present at our #IROS2020 workshop "Perception, Learning, and Control for Autonomous Agile Vehicles"
+* More details: [FPV-VIO-COMPETITION](https://uzh-rpg.github.io/IROS2020-FPV-VIO-Competition/)
