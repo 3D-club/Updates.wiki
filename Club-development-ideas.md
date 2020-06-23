@@ -10,8 +10,8 @@
 This project is for making foam wings that help us minimize the time required for making a wing. This also helps if we need to make any project that includes planes or wings. This helps to make our work more efficient, we can iterate more on the wing designs and planforms in large scale in a short period of time.
 
  **Proposal of homemade CNC foam cutting machine** 
-[Inspired from this video](https://youtu.be/oIKEYM-lMWQ)
-[brief information and detailed explanations](https://howtomechatronics.com/projects/arduino-cnc-foam-cutting-machine/)
+* [Inspired from this video](https://youtu.be/oIKEYM-lMWQ)
+* [brief information and detailed explanations](https://howtomechatronics.com/projects/arduino-cnc-foam-cutting-machine/)
 
 
 
