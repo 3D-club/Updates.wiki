@@ -13,5 +13,22 @@ This project is for making foam wings that help us minimize the time required fo
 * [Inspired from this video](https://youtu.be/oIKEYM-lMWQ)
 * [brief information and detailed explanations](https://howtomechatronics.com/projects/arduino-cnc-foam-cutting-machine/)
 
+## 23rd June, 2020; 19:00 
+**meeting for discussion about:**
+* Design of the project
+* materials required
+* total cost estimation
+* tronix system for CNC system
 
-
+## MOM
+* finalized the properties required 
+* required to make the proper design and estimate the cost of each product tronix and the other design parts.
+* analyze the software, and tronix hardware required. 
+***
+### Design: 
+4 axial CNC
+![CNC design](https://www.rckeith.co.uk/wp-content/uploads/2018/06/4-axis-hotwire-cnc.jpg)
+* [video of the making the 4 axial CNC](https://www.youtube.com/watch?v=KqO7zNhOaSw&t=8s)
+cad design as below
+![cad](https://github.com/3D-club/Updates/blob/sai_charan/FC4-Assembled-both-towers-v1.jpg)
+* [list of all the parts](https://github.com/3D-club/Updates/blob/sai_charan/cnc.pdf)
