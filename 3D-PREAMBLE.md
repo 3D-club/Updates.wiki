@@ -36,10 +36,12 @@ materials already used in the club.
 ## Cleanliness:
 “Cleanliness and order are not matters of instinct, they are matters of education, and like most great things, you must cultivate the taste for them” - Benjamin Disraeli.
 Always keep your workspace neat and organized, whether it be Scient or 3D room. And abide by rules and regulations of Scient. 
-
+***
 ## Document your works:
  **“ Science never solves a problem without creating ten more” - George Bernard Shaw.**
 Always keep track of your work and progress by documenting them in Github.
-Welfare:
-**“ Time you enjoy wasting was not wasted” - John Lennon.**
-_We will have fun activities at regular intervals_
+***
+## Welfare:
+**"Time you enjoy wasting was not wasted" - John Lennon."**
+We will have fun activities at regular intervals.
+***
