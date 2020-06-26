@@ -32,3 +32,26 @@ This project is for making foam wings that help us minimize the time required fo
 cad design as below
 ![cad](https://github.com/3D-club/Updates/blob/sai_charan/FC4-Assembled-both-towers-v1.jpg)
 * [list of all the parts](https://github.com/3D-club/Updates/blob/sai_charan/cnc.pdf)
+
+
+**cart of the parts and the links are:**
+
+![rails](https://m.media-amazon.com/images/I/418nnKhCXEL._AC_AA180_.jpg) 
+* no of pcs required: 8
+* link to buy: [https://www.amazon.in/gp/product/B018QYOZJS/ref=ox_sc_act_title_1?smid=A2NMJJNSXUTZZ3&psc=1](https://www.amazon.in/gp/product/B018QYOZJS/ref=ox_sc_act_title_1?smid=A2NMJJNSXUTZZ3&psc=1)
+* cost: RS 125 per 2pcs
+
+![couplers](https://m.media-amazon.com/images/I/416W4mTgr0L._AC_AA180_.jpg)
+* no of pcs required: 4
+* link to buy: [https://www.amazon.in/gp/product/B078WT2QSV/ref=ox_sc_act_title_2?smid=A2E08IVCR59E2Y&psc=1](https://www.amazon.in/gp/product/B078WT2QSV/ref=ox_sc_act_title_2?smid=A2E08IVCR59E2Y&psc=1)
+* cost: RS 449 per 2pcs
+
+![actuators](https://m.media-amazon.com/images/I/71kk8dzy8wL._AC_AA180_.jpg)
+* no of pcs required: 4
+* link to buy: [https://www.amazon.in/gp/product/B08335JCWW/ref=ox_sc_act_title_3?smid=AT95IG9ONZD7S&psc=1](https://www.amazon.in/gp/product/B08335JCWW/ref=ox_sc_act_title_3?smid=AT95IG9ONZD7S&psc=1)
+* cost: RS.560 per 2pcs
+
+![nicrome wire](https://m.media-amazon.com/images/I/515zSoTA71L._AC_AA180_.jpg)
+* no of pcs required: 1
+* link to buy: [https://www.amazon.in/gp/product/B07KCQPJK3/ref=ox_sc_act_title_4?smid=AP7MBNLZTN3FQ&psc=1](https://www.amazon.in/gp/product/B07KCQPJK3/ref=ox_sc_act_title_4?smid=AP7MBNLZTN3FQ&psc=1)
+* cost: RS.199 per 5mtrs
