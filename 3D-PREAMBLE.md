@@ -1,5 +1,8 @@
 # 3D PREAMBLE
+> > > ![logo](https://github.com/3D-club/Updates/blob/sai_charan/3D%20GRADIENT.jpg)
+***
 ## Teamwork
+
 We are not a team because we work together. We are a team because we respect, trust, and
 care for each other. Every individual doesn’t have to possess superlative technical and social
 skills, but the team overall needs a healthy dose of both. Diversity in knowledge, views, and
