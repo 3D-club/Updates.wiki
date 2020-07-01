@@ -1,4 +1,4 @@
-### This article is briefly about the mistakes that we have done during our work and also in our work. I(Sai Charan) narrating some of the issues.
+### This article is briefly about the mistakes that we have done during our work and also in our work. I(Sai Charan) am narrating some of the issues.
 *** 
 ## [MIT(SkyRush-2019)](https://github.com/3D-club/Updates/wiki/_Competitions-2019-2020#mit---skyrush-2019) and [VIT (Aerodominator-2019)](https://github.com/3D-club/Updates/wiki/_Competitions-2019-2020#vit---aerodominator-2019) planes
 
