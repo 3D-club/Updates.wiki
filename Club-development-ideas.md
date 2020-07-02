@@ -55,3 +55,8 @@ cad design as below
 * no of pcs required: 1
 * link to buy: [https://www.amazon.in/gp/product/B07KCQPJK3/ref=ox_sc_act_title_4?smid=AP7MBNLZTN3FQ&psc=1](https://www.amazon.in/gp/product/B07KCQPJK3/ref=ox_sc_act_title_4?smid=AP7MBNLZTN3FQ&psc=1)
 * cost: RS.199 per 5mtrs
+
+Miscellaneous
+* two springs
+* screws and bolts
+* wood 
