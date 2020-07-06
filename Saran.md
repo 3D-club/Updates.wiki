@@ -31,3 +31,7 @@ Tamil, English, Hindi- can understand, korean - can read (learnt in 4 days, simp
 
 # **18/06/2020**
 1. Learnt about vector processors
+
+# **06/07/2020**
+1. Started an Intern under Dr.Venkataramani at NITT ECE dept on developing a single cycle pipelined processor
+2. Started analysis on FPV VIO - IROS competition 
