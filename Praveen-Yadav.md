@@ -10,7 +10,7 @@
 (under construction 🔢 :)  )
 
 ### (12-14)th Jun 2020  
-* an example of how to apply visual odometry https://a[here](https://avisingh599.github.io/vision/visual-odometry-full/)
+* an example of how to apply visual odometry [click here](https://avisingh599.github.io/vision/visual-odometry-full/)
 
 ### (12-14)th Jun 2020  
 * Learning about **frequency-based image reconstruction techniques** and making interesting assignments for e-YSIP.
