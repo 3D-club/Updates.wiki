@@ -7,7 +7,12 @@
 * **Control systems**
 
 ## Things, I have tried
-(under construction 🔢 :)  )
+* **Microcontrollers (Atmega 2560,328p)
+* **Basic Image processing, Stereo-vision
+
+## Currently working/learning
+* **RTOS(Real-Time Operating Systems)
+* **SLAM(Simultaneous Localization and Mapping)
 
 ### (12-14)th Jun 2020  
 * an example of how to apply visual odometry [click here](https://avisingh599.github.io/vision/visual-odometry-full/)
