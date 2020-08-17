@@ -1,4 +1,3 @@
-Daily Updates
 
 ## Summary of what I know till now will update once I learn new things:
 
