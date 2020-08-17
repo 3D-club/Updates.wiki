@@ -9,16 +9,18 @@ Daily Updates
 * JavaScript
 * C++(started learning, not that good)
 
-* ### OS:
-* Ubuntu
-* Win 7
+* ### areas I'm actively working on:
+* Path planning
+* SLAM
+* Autonomous vehicles
 
-* ### Other softwares/simulators:
-* ROS(basic)
+* ### softwares/simulators:
+* ROS
 * Blender(basic)
 * Gazebo(in progress)
 * V-Rep(thinking of learning)
 * RTOS
+* Proteus
 
 * ### Courses done
 * Unit testing with unity framework to test embedded c programs.
@@ -27,12 +29,12 @@ Daily Updates
 * ### Projects:
 
 * #### Ball blast game
-* Used JavaScript and HTML to develop simple web based game.
+* Used JavaScript and HTML to develop a simple web-based game.
 * #### Line follower bot
 * Used Dijkstra & backtracking algorithm for path planning
 * #### AIR(autonomous drone)
 * work in progress
 * #### Unit testing with unity framework. RTOS
-* Made microcontroller codes for I/O interface,Timer, Interrupts, I2C, etc.
+* Made microcontroller codes for I/O interface, Timer, Interrupts, I2C, etc.
 * Made testing scripts to check those codes.
-* Learned about hwi,swi,clock, task, mems,etc.
+* Learned about hwi, swi, clock, task, mems,etc.
