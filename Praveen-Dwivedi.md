@@ -10,7 +10,7 @@ Daily Updates
 * C++(started learning, not that good)
 
 * ### areas I'm actively working on:
-* Path planning
+* Path planning and Motion Planning
 * SLAM
 * Autonomous vehicles
 
