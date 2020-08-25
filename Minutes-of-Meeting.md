@@ -47,6 +47,14 @@
 * next design tasks (hover and drone) further discussion is required
 * session about dimensioning iterations of a plane.
 
+***
+
+##25th August,2020-  4.30 pm ,among 3rd years
+1. Though of teaching them Ansys by giving tutorials and conducting some sessions.
+2. Discussed on Ansys session timings and what to teach and a practise task.
+3. Finalised workflow regarding making juniors learn the approch how glider and design report is made.
+4. Thought of splitting into 3 teams of juniors for making design reports for coming virtual competion of VIT.
+
 
 
 
