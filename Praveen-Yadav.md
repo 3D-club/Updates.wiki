@@ -14,6 +14,10 @@
 * **RTOS(Real-Time Operating Systems)
 * **SLAM(Simultaneous Localization and Mapping)
 
+### (25-30)jul 2020  
+* RTOS lecture series:[Youtube link](https://www.youtube.com/playlist?list=PLJ5C_6qdAvBH-JNRIlupFb44miyx9M8JD)
+* linkedin article [link](https://www.linkedin.com/pulse/7-steps-i-follow-developing-device-driver-natarajan-dakshinamurthy/)
+
 ### (12-14)th Jun 2020  
 * an example of how to apply visual odometry [click here](https://avisingh599.github.io/vision/visual-odometry-full/)
 
