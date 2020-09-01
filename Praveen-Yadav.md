@@ -7,8 +7,9 @@
 * **Control systems**
 
 ## Things, I have tried
-* **Microcontrollers (Atmega 2560,328p)
+* **Microcontrollers (Atmega 2560,328p / Intel's 8051)
 * **Basic Image processing, Stereo-vision
+
 
 ## Currently working/learning
 * **RTOS(Real-Time Operating Systems)
