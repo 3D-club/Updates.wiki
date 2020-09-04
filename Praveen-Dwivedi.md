@@ -16,9 +16,8 @@
 * ### softwares/simulators:
 * ROS
 * Blender(basic)
-* Gazebo(in progress)
-* V-Rep(thinking of learning)
-* RTOS
+* Gazebo
+* RTOS(only concepts)
 * Proteus
 
 * ### Courses done
