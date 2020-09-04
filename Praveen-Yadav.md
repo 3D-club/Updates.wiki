@@ -15,7 +15,11 @@
 * **RTOS(Real-Time Operating Systems)
 * **SLAM(Simultaneous Localization and Mapping)
 
-### (25-30)jul 2020  
+
+### 4th sep 2020  
+* [Kalman filter easiest way](https://towardsdatascience.com/kalman-filter-interview-bdc39f3e6cf3)
+
+### (25-30)AUg 2020  
 * RTOS lecture series:[Youtube link](https://www.youtube.com/playlist?list=PLJ5C_6qdAvBH-JNRIlupFb44miyx9M8JD)
 * linkedin article on basic device drivers. [link](https://www.linkedin.com/pulse/7-steps-i-follow-developing-device-driver-natarajan-dakshinamurthy/)
 
