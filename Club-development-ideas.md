@@ -60,3 +60,19 @@ Miscellaneous
 * two springs
 * screws and bolts
 * wood 
+
+
+
+
+# The final model
+***
+## Idea of collaboration (combining both 3d printer and CNC machine in one single machine)
+
+Here's the idea, A special design of the 3d printer should enable us to add some extra accessories, such that we can use the same machine for multiple purposes. 
+
+After some designs and discussions [Darshan](https://github.com/3D-club/Updates/wiki/Darshan) and me [(Sai Charan)](https://github.com/3D-club/Updates/wiki/Sai-Charan) came up with some designs and optimized them and made a final design. That was further converted into the CADD model as shown in the following pictures
+![pic1](https://github.com/3D-club/Updates/blob/master/Annotation%202020-09-10%20101724.png)
+![pic 2](https://github.com/3D-club/Updates/blob/master/Annotation%202020-09-10%20101639.png)
+![pic 3](https://github.com/3D-club/Updates/blob/master/Annotation%202020-09-10%20101527.png)
+![pic 4](https://github.com/3D-club/Updates/blob/master/Annotation%202020-09-10%20101347.png)
+ 
