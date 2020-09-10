@@ -70,7 +70,7 @@ Miscellaneous
 
 Here's the idea, A special design of the 3d printer should enable us to add some extra accessories, such that we can use the same machine for multiple purposes. 
 
-After some designs and discussions [Darshan](https://github.com/3D-club/Updates/wiki/Darshan) and me [(Sai Charan)](https://github.com/3D-club/Updates/wiki/Sai-Charan) came up with some designs and optimized them and made a final design. That was further converted into the CADD model as shown in the following pictures. The Solidworks Assembly File is given [here](https://github.com/3D-club/Updates/blob/master/main%20assambly1.SLDASM)
+After some designs and discussions [Darshan](https://github.com/3D-club/Updates/wiki/Darshan) and me [(Sai Charan)](https://github.com/3D-club/Updates/wiki/Sai-Charan) came up with some designs and optimized them and made a final design. That was further converted into the CADD model as shown in the following pictures. The Solidworks Assembly File is given [here](https://github.com/3D-club/Updates/blob/master/main%20assambly1.SLDASM).
 ***
 ![pic1](https://github.com/3D-club/Updates/blob/master/Annotation%202020-09-10%20101724.png)
 ***
