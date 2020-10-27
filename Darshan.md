@@ -41,6 +41,6 @@ after this, you can go for
 sudo pip install dronekit
 ```
 
-I hope this helps...
+I hope this helps..
 ---------------
 
