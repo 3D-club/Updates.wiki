@@ -7,7 +7,7 @@
 ### Drone Hardware
 ### SLAM
 
-To learn the homogeneous coordinate system in a better way, here is a link to a youtube channel that will give you a better idea without any prerequisites
+. To learn the homogeneous coordinate system in a better way, here is a link to a youtube channel that will give you a better idea without any prerequisites
 [Link to the youtube video](https://youtu.be/6EJKuq9Vv_w)
 
 ------------
