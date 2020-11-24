@@ -1,4 +1,3 @@
-**"Life and time are the world’s best teachers. Life teaches us to make good use of time and time teaches us the value of life" - Dr.A.P.J.Abdul Kalam**
 
    
      
